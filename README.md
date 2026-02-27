@@ -1,21 +1,10 @@
-# MVP: Дополнительные услуги (Ancillaries)
+## About the project
 
-Небольшое тестовое задание на React + TypeScript.  
-Реализован экран выбора дополнительных услуг с подсчётом итоговой суммы.
+This is a React application built with Vite.
+The project demonstrates component-based architecture, routing and state management.
 
-## Функциональность
-- отображение списка услуг
-- добавление / удаление услуг
-- защита от дублирования
-- автоматический подсчёт общей суммы
-- адаптивная вёрстка (mobile-first)
-
-## Технологии
+### Tech stack
 - React
-- TypeScript
+- TypeScript / JavaScript
 - Vite
-
-## Запуск проекта
-```bash
-npm install
-npm run dev
+- React Router
